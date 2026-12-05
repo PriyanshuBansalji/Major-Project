@@ -1,0 +1,63 @@
+{
+  "model_name": "Random Forest Intrusion Detection Classifier",
+  "algorithm": "RandomForestClassifier(n_estimators=200, max_depth=18, class_weight=None)",
+  "version": "2.0.0",
+  "classification_mode": "binary",
+  "training_timestamp": "2026-12-04T19:05:30.824415+00:00",
+  "dataset": "UNSW-NB15 Official Dataset",
+  "train_split": "175341 records",
+  "test_split": "82332 records",
+  "evaluation": {
+    "accuracy": 0.8779,
+    "precision": 0.8248,
+    "recall": 0.9882,
+    "f1_score": 0.8991,
+    "false_positive_rate": 0.2571,
+    "confusion_matrix": {
+      "tn": 27487,
+      "fp": 9513,
+      "fn": 536,
+      "tp": 44796
+    },
+    "per_class_metrics": {
+      "Normal": {
+        "precision": 0.9809,
+        "recall": 0.7429,
+        "f1_score": 0.8455,
+        "support": 37000
+      },
+      "Attack": {
+        "precision": 0.8248,
+        "recall": 0.9882,
+        "f1_score": 0.8991,
+        "support": 45332
+      }
+    }
+  },
+  "top_features": [
+    {
+      "name": "sttl",
+      "importance": 0.2705
+    },
+    {
+      "name": "ct_state_ttl",
+      "importance": 0.1775
+    },
+    {
+      "name": "dttl",
+      "importance": 0.0757
+    },
+    {
+      "name": "dload",
+      "importance": 0.0731
+    },
+    {
+      "name": "dmean",
+      "importance": 0.0637
+    }
+  ],
+  "attack_categories": [
+    "Normal",
+    "Attack"
+  ]
+}

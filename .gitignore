@@ -1,0 +1,40 @@
+# Environments — .env excluded from git (contains secrets)
+.env
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.npm
+*.tsbuildinfo
+
+# Database
+*.db
+*.sqlite3
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# ML Model artifacts & logs
+ml/artifacts/*.joblib
+ml/artifacts/*.pkl
+*.log
+
+# Vector DB
+chroma_db/
+knowledge_base_chroma/
+
+# OS
+.DS_Store
+Thumbs.db
+
